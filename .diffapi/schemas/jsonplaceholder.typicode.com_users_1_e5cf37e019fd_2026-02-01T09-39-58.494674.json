@@ -1,0 +1,130 @@
+{
+  "url": "https://jsonplaceholder.typicode.com/users/1",
+  "timestamp": "2026-02-01T09-39-58.494674",
+  "schema": {
+    "type": "object",
+    "path": "$",
+    "fields": {
+      "id": {
+        "type": "integer",
+        "path": "$.id",
+        "nullable": false
+      },
+      "name": {
+        "type": "string",
+        "path": "$.name",
+        "nullable": false
+      },
+      "username": {
+        "type": "string",
+        "path": "$.username",
+        "nullable": false
+      },
+      "email": {
+        "type": "string",
+        "path": "$.email",
+        "nullable": false
+      },
+      "address": {
+        "type": "object",
+        "path": "$.address",
+        "fields": {
+          "street": {
+            "type": "string",
+            "path": "$.address.street",
+            "nullable": false
+          },
+          "suite": {
+            "type": "string",
+            "path": "$.address.suite",
+            "nullable": false
+          },
+          "city": {
+            "type": "string",
+            "path": "$.address.city",
+            "nullable": false
+          },
+          "zipcode": {
+            "type": "string",
+            "path": "$.address.zipcode",
+            "nullable": false
+          },
+          "geo": {
+            "type": "object",
+            "path": "$.address.geo",
+            "fields": {
+              "lat": {
+                "type": "string",
+                "path": "$.address.geo.lat",
+                "nullable": false
+              },
+              "lng": {
+                "type": "string",
+                "path": "$.address.geo.lng",
+                "nullable": false
+              }
+            },
+            "nullable": false
+          }
+        },
+        "nullable": false
+      },
+      "phone": {
+        "type": "string",
+        "path": "$.phone",
+        "nullable": false
+      },
+      "website": {
+        "type": "string",
+        "path": "$.website",
+        "nullable": false
+      },
+      "company": {
+        "type": "object",
+        "path": "$.company",
+        "fields": {
+          "name": {
+            "type": "string",
+            "path": "$.company.name",
+            "nullable": false
+          },
+          "catchPhrase": {
+            "type": "string",
+            "path": "$.company.catchPhrase",
+            "nullable": false
+          },
+          "bs": {
+            "type": "string",
+            "path": "$.company.bs",
+            "nullable": false
+          }
+        },
+        "nullable": false
+      }
+    },
+    "nullable": false
+  },
+  "sample_response": {
+    "id": 1,
+    "name": "Leanne Graham",
+    "username": "Bret",
+    "email": "Sincere@april.biz",
+    "address": {
+      "street": "Kulas Light",
+      "suite": "Apt. 556",
+      "city": "Gwenborough",
+      "zipcode": "92998-3874",
+      "geo": {
+        "lat": "-37.3159",
+        "lng": "81.1496"
+      }
+    },
+    "phone": "1-770-736-8031 x56442",
+    "website": "hildegard.org",
+    "company": {
+      "name": "Romaguera-Crona",
+      "catchPhrase": "Multi-layered client-server neural-net",
+      "bs": "harness real-time e-markets"
+    }
+  }
+}

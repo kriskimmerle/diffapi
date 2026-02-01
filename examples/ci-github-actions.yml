@@ -1,0 +1,65 @@
+# Example GitHub Actions workflow for monitoring API schema drift
+
+name: API Schema Drift Check
+
+on:
+  # Run every 6 hours
+  schedule:
+    - cron: '0 */6 * * *'
+  
+  # Allow manual trigger
+  workflow_dispatch:
+  
+  # Run on pushes to main
+  push:
+    branches: [main]
+
+jobs:
+  check-api-schema:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+      
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      
+      - name: Install diffapi
+        run: pip install diffapi
+      
+      - name: Check API endpoints
+        env:
+          API_TOKEN: ${{ secrets.API_TOKEN }}
+        run: |
+          # Check multiple endpoints
+          diffapi diff --check -H "Authorization: Bearer $API_TOKEN" \
+            https://api.partner.com/v1/users || exit_code=$?
+          
+          diffapi diff --check -H "Authorization: Bearer $API_TOKEN" \
+            https://api.partner.com/v1/posts || exit_code=$?
+          
+          # Exit with error if any checks failed
+          exit ${exit_code:-0}
+      
+      - name: Upload snapshots as artifacts
+        if: always()
+        uses: actions/upload-artifact@v3
+        with:
+          name: api-snapshots
+          path: .diffapi/
+      
+      - name: Notify on failure
+        if: failure()
+        uses: actions/github-script@v6
+        with:
+          script: |
+            github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: '🚨 API Schema Breaking Changes Detected',
+              body: 'The API schema check failed. Review the workflow logs for details.',
+              labels: ['api', 'breaking-change']
+            })

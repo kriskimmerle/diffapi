@@ -1,0 +1,788 @@
+{
+  "url": "https://api.github.com/repos/python/cpython",
+  "timestamp": "2026-02-01T09-40-05.248300",
+  "schema": {
+    "type": "object",
+    "path": "$",
+    "fields": {
+      "id": {
+        "type": "integer",
+        "path": "$.id",
+        "nullable": false
+      },
+      "node_id": {
+        "type": "string",
+        "path": "$.node_id",
+        "nullable": false
+      },
+      "name": {
+        "type": "string",
+        "path": "$.name",
+        "nullable": false
+      },
+      "full_name": {
+        "type": "string",
+        "path": "$.full_name",
+        "nullable": false
+      },
+      "private": {
+        "type": "boolean",
+        "path": "$.private",
+        "nullable": false
+      },
+      "owner": {
+        "type": "object",
+        "path": "$.owner",
+        "fields": {
+          "login": {
+            "type": "string",
+            "path": "$.owner.login",
+            "nullable": false
+          },
+          "id": {
+            "type": "integer",
+            "path": "$.owner.id",
+            "nullable": false
+          },
+          "node_id": {
+            "type": "string",
+            "path": "$.owner.node_id",
+            "nullable": false
+          },
+          "avatar_url": {
+            "type": "string",
+            "path": "$.owner.avatar_url",
+            "nullable": false
+          },
+          "gravatar_id": {
+            "type": "string",
+            "path": "$.owner.gravatar_id",
+            "nullable": false
+          },
+          "url": {
+            "type": "string",
+            "path": "$.owner.url",
+            "nullable": false
+          },
+          "html_url": {
+            "type": "string",
+            "path": "$.owner.html_url",
+            "nullable": false
+          },
+          "followers_url": {
+            "type": "string",
+            "path": "$.owner.followers_url",
+            "nullable": false
+          },
+          "following_url": {
+            "type": "string",
+            "path": "$.owner.following_url",
+            "nullable": false
+          },
+          "gists_url": {
+            "type": "string",
+            "path": "$.owner.gists_url",
+            "nullable": false
+          },
+          "starred_url": {
+            "type": "string",
+            "path": "$.owner.starred_url",
+            "nullable": false
+          },
+          "subscriptions_url": {
+            "type": "string",
+            "path": "$.owner.subscriptions_url",
+            "nullable": false
+          },
+          "organizations_url": {
+            "type": "string",
+            "path": "$.owner.organizations_url",
+            "nullable": false
+          },
+          "repos_url": {
+            "type": "string",
+            "path": "$.owner.repos_url",
+            "nullable": false
+          },
+          "events_url": {
+            "type": "string",
+            "path": "$.owner.events_url",
+            "nullable": false
+          },
+          "received_events_url": {
+            "type": "string",
+            "path": "$.owner.received_events_url",
+            "nullable": false
+          },
+          "type": {
+            "type": "string",
+            "path": "$.owner.type",
+            "nullable": false
+          },
+          "user_view_type": {
+            "type": "string",
+            "path": "$.owner.user_view_type",
+            "nullable": false
+          },
+          "site_admin": {
+            "type": "boolean",
+            "path": "$.owner.site_admin",
+            "nullable": false
+          }
+        },
+        "nullable": false
+      },
+      "html_url": {
+        "type": "string",
+        "path": "$.html_url",
+        "nullable": false
+      },
+      "description": {
+        "type": "string",
+        "path": "$.description",
+        "nullable": false
+      },
+      "fork": {
+        "type": "boolean",
+        "path": "$.fork",
+        "nullable": false
+      },
+      "url": {
+        "type": "string",
+        "path": "$.url",
+        "nullable": false
+      },
+      "forks_url": {
+        "type": "string",
+        "path": "$.forks_url",
+        "nullable": false
+      },
+      "keys_url": {
+        "type": "string",
+        "path": "$.keys_url",
+        "nullable": false
+      },
+      "collaborators_url": {
+        "type": "string",
+        "path": "$.collaborators_url",
+        "nullable": false
+      },
+      "teams_url": {
+        "type": "string",
+        "path": "$.teams_url",
+        "nullable": false
+      },
+      "hooks_url": {
+        "type": "string",
+        "path": "$.hooks_url",
+        "nullable": false
+      },
+      "issue_events_url": {
+        "type": "string",
+        "path": "$.issue_events_url",
+        "nullable": false
+      },
+      "events_url": {
+        "type": "string",
+        "path": "$.events_url",
+        "nullable": false
+      },
+      "assignees_url": {
+        "type": "string",
+        "path": "$.assignees_url",
+        "nullable": false
+      },
+      "branches_url": {
+        "type": "string",
+        "path": "$.branches_url",
+        "nullable": false
+      },
+      "tags_url": {
+        "type": "string",
+        "path": "$.tags_url",
+        "nullable": false
+      },
+      "blobs_url": {
+        "type": "string",
+        "path": "$.blobs_url",
+        "nullable": false
+      },
+      "git_tags_url": {
+        "type": "string",
+        "path": "$.git_tags_url",
+        "nullable": false
+      },
+      "git_refs_url": {
+        "type": "string",
+        "path": "$.git_refs_url",
+        "nullable": false
+      },
+      "trees_url": {
+        "type": "string",
+        "path": "$.trees_url",
+        "nullable": false
+      },
+      "statuses_url": {
+        "type": "string",
+        "path": "$.statuses_url",
+        "nullable": false
+      },
+      "languages_url": {
+        "type": "string",
+        "path": "$.languages_url",
+        "nullable": false
+      },
+      "stargazers_url": {
+        "type": "string",
+        "path": "$.stargazers_url",
+        "nullable": false
+      },
+      "contributors_url": {
+        "type": "string",
+        "path": "$.contributors_url",
+        "nullable": false
+      },
+      "subscribers_url": {
+        "type": "string",
+        "path": "$.subscribers_url",
+        "nullable": false
+      },
+      "subscription_url": {
+        "type": "string",
+        "path": "$.subscription_url",
+        "nullable": false
+      },
+      "commits_url": {
+        "type": "string",
+        "path": "$.commits_url",
+        "nullable": false
+      },
+      "git_commits_url": {
+        "type": "string",
+        "path": "$.git_commits_url",
+        "nullable": false
+      },
+      "comments_url": {
+        "type": "string",
+        "path": "$.comments_url",
+        "nullable": false
+      },
+      "issue_comment_url": {
+        "type": "string",
+        "path": "$.issue_comment_url",
+        "nullable": false
+      },
+      "contents_url": {
+        "type": "string",
+        "path": "$.contents_url",
+        "nullable": false
+      },
+      "compare_url": {
+        "type": "string",
+        "path": "$.compare_url",
+        "nullable": false
+      },
+      "merges_url": {
+        "type": "string",
+        "path": "$.merges_url",
+        "nullable": false
+      },
+      "archive_url": {
+        "type": "string",
+        "path": "$.archive_url",
+        "nullable": false
+      },
+      "downloads_url": {
+        "type": "string",
+        "path": "$.downloads_url",
+        "nullable": false
+      },
+      "issues_url": {
+        "type": "string",
+        "path": "$.issues_url",
+        "nullable": false
+      },
+      "pulls_url": {
+        "type": "string",
+        "path": "$.pulls_url",
+        "nullable": false
+      },
+      "milestones_url": {
+        "type": "string",
+        "path": "$.milestones_url",
+        "nullable": false
+      },
+      "notifications_url": {
+        "type": "string",
+        "path": "$.notifications_url",
+        "nullable": false
+      },
+      "labels_url": {
+        "type": "string",
+        "path": "$.labels_url",
+        "nullable": false
+      },
+      "releases_url": {
+        "type": "string",
+        "path": "$.releases_url",
+        "nullable": false
+      },
+      "deployments_url": {
+        "type": "string",
+        "path": "$.deployments_url",
+        "nullable": false
+      },
+      "created_at": {
+        "type": "string",
+        "path": "$.created_at",
+        "nullable": false
+      },
+      "updated_at": {
+        "type": "string",
+        "path": "$.updated_at",
+        "nullable": false
+      },
+      "pushed_at": {
+        "type": "string",
+        "path": "$.pushed_at",
+        "nullable": false
+      },
+      "git_url": {
+        "type": "string",
+        "path": "$.git_url",
+        "nullable": false
+      },
+      "ssh_url": {
+        "type": "string",
+        "path": "$.ssh_url",
+        "nullable": false
+      },
+      "clone_url": {
+        "type": "string",
+        "path": "$.clone_url",
+        "nullable": false
+      },
+      "svn_url": {
+        "type": "string",
+        "path": "$.svn_url",
+        "nullable": false
+      },
+      "homepage": {
+        "type": "string",
+        "path": "$.homepage",
+        "nullable": false
+      },
+      "size": {
+        "type": "integer",
+        "path": "$.size",
+        "nullable": false
+      },
+      "stargazers_count": {
+        "type": "integer",
+        "path": "$.stargazers_count",
+        "nullable": false
+      },
+      "watchers_count": {
+        "type": "integer",
+        "path": "$.watchers_count",
+        "nullable": false
+      },
+      "language": {
+        "type": "string",
+        "path": "$.language",
+        "nullable": false
+      },
+      "has_issues": {
+        "type": "boolean",
+        "path": "$.has_issues",
+        "nullable": false
+      },
+      "has_projects": {
+        "type": "boolean",
+        "path": "$.has_projects",
+        "nullable": false
+      },
+      "has_downloads": {
+        "type": "boolean",
+        "path": "$.has_downloads",
+        "nullable": false
+      },
+      "has_wiki": {
+        "type": "boolean",
+        "path": "$.has_wiki",
+        "nullable": false
+      },
+      "has_pages": {
+        "type": "boolean",
+        "path": "$.has_pages",
+        "nullable": false
+      },
+      "has_discussions": {
+        "type": "boolean",
+        "path": "$.has_discussions",
+        "nullable": false
+      },
+      "forks_count": {
+        "type": "integer",
+        "path": "$.forks_count",
+        "nullable": false
+      },
+      "mirror_url": {
+        "type": "null",
+        "path": "$.mirror_url",
+        "nullable": true
+      },
+      "archived": {
+        "type": "boolean",
+        "path": "$.archived",
+        "nullable": false
+      },
+      "disabled": {
+        "type": "boolean",
+        "path": "$.disabled",
+        "nullable": false
+      },
+      "open_issues_count": {
+        "type": "integer",
+        "path": "$.open_issues_count",
+        "nullable": false
+      },
+      "license": {
+        "type": "object",
+        "path": "$.license",
+        "fields": {
+          "key": {
+            "type": "string",
+            "path": "$.license.key",
+            "nullable": false
+          },
+          "name": {
+            "type": "string",
+            "path": "$.license.name",
+            "nullable": false
+          },
+          "spdx_id": {
+            "type": "string",
+            "path": "$.license.spdx_id",
+            "nullable": false
+          },
+          "url": {
+            "type": "null",
+            "path": "$.license.url",
+            "nullable": true
+          },
+          "node_id": {
+            "type": "string",
+            "path": "$.license.node_id",
+            "nullable": false
+          }
+        },
+        "nullable": false
+      },
+      "allow_forking": {
+        "type": "boolean",
+        "path": "$.allow_forking",
+        "nullable": false
+      },
+      "is_template": {
+        "type": "boolean",
+        "path": "$.is_template",
+        "nullable": false
+      },
+      "web_commit_signoff_required": {
+        "type": "boolean",
+        "path": "$.web_commit_signoff_required",
+        "nullable": false
+      },
+      "topics": {
+        "type": "array",
+        "path": "$.topics",
+        "items": {
+          "type": "unknown"
+        },
+        "nullable": false
+      },
+      "visibility": {
+        "type": "string",
+        "path": "$.visibility",
+        "nullable": false
+      },
+      "forks": {
+        "type": "integer",
+        "path": "$.forks",
+        "nullable": false
+      },
+      "open_issues": {
+        "type": "integer",
+        "path": "$.open_issues",
+        "nullable": false
+      },
+      "watchers": {
+        "type": "integer",
+        "path": "$.watchers",
+        "nullable": false
+      },
+      "default_branch": {
+        "type": "string",
+        "path": "$.default_branch",
+        "nullable": false
+      },
+      "temp_clone_token": {
+        "type": "null",
+        "path": "$.temp_clone_token",
+        "nullable": true
+      },
+      "custom_properties": {
+        "type": "object",
+        "path": "$.custom_properties",
+        "fields": {},
+        "nullable": false
+      },
+      "organization": {
+        "type": "object",
+        "path": "$.organization",
+        "fields": {
+          "login": {
+            "type": "string",
+            "path": "$.organization.login",
+            "nullable": false
+          },
+          "id": {
+            "type": "integer",
+            "path": "$.organization.id",
+            "nullable": false
+          },
+          "node_id": {
+            "type": "string",
+            "path": "$.organization.node_id",
+            "nullable": false
+          },
+          "avatar_url": {
+            "type": "string",
+            "path": "$.organization.avatar_url",
+            "nullable": false
+          },
+          "gravatar_id": {
+            "type": "string",
+            "path": "$.organization.gravatar_id",
+            "nullable": false
+          },
+          "url": {
+            "type": "string",
+            "path": "$.organization.url",
+            "nullable": false
+          },
+          "html_url": {
+            "type": "string",
+            "path": "$.organization.html_url",
+            "nullable": false
+          },
+          "followers_url": {
+            "type": "string",
+            "path": "$.organization.followers_url",
+            "nullable": false
+          },
+          "following_url": {
+            "type": "string",
+            "path": "$.organization.following_url",
+            "nullable": false
+          },
+          "gists_url": {
+            "type": "string",
+            "path": "$.organization.gists_url",
+            "nullable": false
+          },
+          "starred_url": {
+            "type": "string",
+            "path": "$.organization.starred_url",
+            "nullable": false
+          },
+          "subscriptions_url": {
+            "type": "string",
+            "path": "$.organization.subscriptions_url",
+            "nullable": false
+          },
+          "organizations_url": {
+            "type": "string",
+            "path": "$.organization.organizations_url",
+            "nullable": false
+          },
+          "repos_url": {
+            "type": "string",
+            "path": "$.organization.repos_url",
+            "nullable": false
+          },
+          "events_url": {
+            "type": "string",
+            "path": "$.organization.events_url",
+            "nullable": false
+          },
+          "received_events_url": {
+            "type": "string",
+            "path": "$.organization.received_events_url",
+            "nullable": false
+          },
+          "type": {
+            "type": "string",
+            "path": "$.organization.type",
+            "nullable": false
+          },
+          "user_view_type": {
+            "type": "string",
+            "path": "$.organization.user_view_type",
+            "nullable": false
+          },
+          "site_admin": {
+            "type": "boolean",
+            "path": "$.organization.site_admin",
+            "nullable": false
+          }
+        },
+        "nullable": false
+      },
+      "network_count": {
+        "type": "integer",
+        "path": "$.network_count",
+        "nullable": false
+      },
+      "subscribers_count": {
+        "type": "integer",
+        "path": "$.subscribers_count",
+        "nullable": false
+      }
+    },
+    "nullable": false
+  },
+  "sample_response": {
+    "id": 81598961,
+    "node_id": "MDEwOlJlcG9zaXRvcnk4MTU5ODk2MQ==",
+    "name": "cpython",
+    "full_name": "python/cpython",
+    "private": false,
+    "owner": {
+      "login": "python",
+      "id": 1525981,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MjU5ODE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1525981?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/python",
+      "html_url": "https://github.com/python",
+      "followers_url": "https://api.github.com/users/python/followers",
+      "following_url": "https://api.github.com/users/python/following{/other_user}",
+      "gists_url": "https://api.github.com/users/python/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/python/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/python/subscriptions",
+      "organizations_url": "https://api.github.com/users/python/orgs",
+      "repos_url": "https://api.github.com/users/python/repos",
+      "events_url": "https://api.github.com/users/python/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/python/received_events",
+      "type": "Organization",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "html_url": "https://github.com/python/cpython",
+    "description": "The Python programming language",
+    "fork": false,
+    "url": "https://api.github.com/repos/python/cpython",
+    "forks_url": "https://api.github.com/repos/python/cpython/forks",
+    "keys_url": "https://api.github.com/repos/python/cpython/keys{/key_id}",
+    "collaborators_url": "https://api.github.com/repos/python/cpython/collaborators{/collaborator}",
+    "teams_url": "https://api.github.com/repos/python/cpython/teams",
+    "hooks_url": "https://api.github.com/repos/python/cpython/hooks",
+    "issue_events_url": "https://api.github.com/repos/python/cpython/issues/events{/number}",
+    "events_url": "https://api.github.com/repos/python/cpython/events",
+    "assignees_url": "https://api.github.com/repos/python/cpython/assignees{/user}",
+    "branches_url": "https://api.github.com/repos/python/cpython/branches{/branch}",
+    "tags_url": "https://api.github.com/repos/python/cpython/tags",
+    "blobs_url": "https://api.github.com/repos/python/cpython/git/blobs{/sha}",
+    "git_tags_url": "https://api.github.com/repos/python/cpython/git/tags{/sha}",
+    "git_refs_url": "https://api.github.com/repos/python/cpython/git/refs{/sha}",
+    "trees_url": "https://api.github.com/repos/python/cpython/git/trees{/sha}",
+    "statuses_url": "https://api.github.com/repos/python/cpython/statuses/{sha}",
+    "languages_url": "https://api.github.com/repos/python/cpython/languages",
+    "stargazers_url": "https://api.github.com/repos/python/cpython/stargazers",
+    "contributors_url": "https://api.github.com/repos/python/cpython/contributors",
+    "subscribers_url": "https://api.github.com/repos/python/cpython/subscribers",
+    "subscription_url": "https://api.github.com/repos/python/cpython/subscription",
+    "commits_url": "https://api.github.com/repos/python/cpython/commits{/sha}",
+    "git_commits_url": "https://api.github.com/repos/python/cpython/git/commits{/sha}",
+    "comments_url": "https://api.github.com/repos/python/cpython/comments{/number}",
+    "issue_comment_url": "https://api.github.com/repos/python/cpython/issues/comments{/number}",
+    "contents_url": "https://api.github.com/repos/python/cpython/contents/{+path}",
+    "compare_url": "https://api.github.com/repos/python/cpython/compare/{base}...{head}",
+    "merges_url": "https://api.github.com/repos/python/cpython/merges",
+    "archive_url": "https://api.github.com/repos/python/cpython/{archive_format}{/ref}",
+    "downloads_url": "https://api.github.com/repos/python/cpython/downloads",
+    "issues_url": "https://api.github.com/repos/python/cpython/issues{/number}",
+    "pulls_url": "https://api.github.com/repos/python/cpython/pulls{/number}",
+    "milestones_url": "https://api.github.com/repos/python/cpython/milestones{/number}",
+    "notifications_url": "https://api.github.com/repos/python/cpython/notifications{?since,all,participating}",
+    "labels_url": "https://api.github.com/repos/python/cpython/labels{/name}",
+    "releases_url": "https://api.github.com/repos/python/cpython/releases{/id}",
+    "deployments_url": "https://api.github.com/repos/python/cpython/deployments",
+    "created_at": "2017-02-10T19:23:51Z",
+    "updated_at": "2026-02-01T07:22:29Z",
+    "pushed_at": "2026-02-01T04:05:46Z",
+    "git_url": "git://github.com/python/cpython.git",
+    "ssh_url": "git@github.com:python/cpython.git",
+    "clone_url": "https://github.com/python/cpython.git",
+    "svn_url": "https://github.com/python/cpython",
+    "homepage": "https://www.python.org",
+    "size": 784416,
+    "stargazers_count": 71299,
+    "watchers_count": 71299,
+    "language": "Python",
+    "has_issues": true,
+    "has_projects": true,
+    "has_downloads": true,
+    "has_wiki": false,
+    "has_pages": false,
+    "has_discussions": false,
+    "forks_count": 33993,
+    "mirror_url": null,
+    "archived": false,
+    "disabled": false,
+    "open_issues_count": 9222,
+    "license": {
+      "key": "other",
+      "name": "Other",
+      "spdx_id": "NOASSERTION",
+      "url": null,
+      "node_id": "MDc6TGljZW5zZTA="
+    },
+    "allow_forking": true,
+    "is_template": false,
+    "web_commit_signoff_required": false,
+    "topics": [],
+    "visibility": "public",
+    "forks": 33993,
+    "open_issues": 9222,
+    "watchers": 71299,
+    "default_branch": "main",
+    "temp_clone_token": null,
+    "custom_properties": {},
+    "organization": {
+      "login": "python",
+      "id": 1525981,
+      "node_id": "MDEyOk9yZ2FuaXphdGlvbjE1MjU5ODE=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/1525981?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/python",
+      "html_url": "https://github.com/python",
+      "followers_url": "https://api.github.com/users/python/followers",
+      "following_url": "https://api.github.com/users/python/following{/other_user}",
+      "gists_url": "https://api.github.com/users/python/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/python/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/python/subscriptions",
+      "organizations_url": "https://api.github.com/users/python/orgs",
+      "repos_url": "https://api.github.com/users/python/repos",
+      "events_url": "https://api.github.com/users/python/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/python/received_events",
+      "type": "Organization",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "network_count": 33993,
+    "subscribers_count": 1535
+  }
+}

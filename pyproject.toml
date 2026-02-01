@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffapi"
+version = "1.0.0"
+description = "CLI tool for detecting API response schema drift"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Kris Kimmerle", email = "kris@kimmerle.com"}
+]
+keywords = ["api", "schema", "diff", "drift", "monitoring", "testing", "ci"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[project.urls]
+Homepage = "https://github.com/kriskimmerle/diffapi"
+Repository = "https://github.com/kriskimmerle/diffapi"
+Issues = "https://github.com/kriskimmerle/diffapi/issues"
+
+[project.scripts]
+diffapi = "diffapi:main"
+
+[tool.setuptools]
+py-modules = ["diffapi"]

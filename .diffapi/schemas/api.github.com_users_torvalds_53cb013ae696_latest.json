@@ -1,0 +1,211 @@
+{
+  "url": "https://api.github.com/users/torvalds",
+  "timestamp": "2026-02-01T09-40-05.646090",
+  "schema": {
+    "type": "object",
+    "path": "$",
+    "fields": {
+      "login": {
+        "type": "string",
+        "path": "$.login",
+        "nullable": false
+      },
+      "id": {
+        "type": "integer",
+        "path": "$.id",
+        "nullable": false
+      },
+      "node_id": {
+        "type": "string",
+        "path": "$.node_id",
+        "nullable": false
+      },
+      "avatar_url": {
+        "type": "string",
+        "path": "$.avatar_url",
+        "nullable": false
+      },
+      "gravatar_id": {
+        "type": "string",
+        "path": "$.gravatar_id",
+        "nullable": false
+      },
+      "url": {
+        "type": "string",
+        "path": "$.url",
+        "nullable": false
+      },
+      "html_url": {
+        "type": "string",
+        "path": "$.html_url",
+        "nullable": false
+      },
+      "followers_url": {
+        "type": "string",
+        "path": "$.followers_url",
+        "nullable": false
+      },
+      "following_url": {
+        "type": "string",
+        "path": "$.following_url",
+        "nullable": false
+      },
+      "gists_url": {
+        "type": "string",
+        "path": "$.gists_url",
+        "nullable": false
+      },
+      "starred_url": {
+        "type": "string",
+        "path": "$.starred_url",
+        "nullable": false
+      },
+      "subscriptions_url": {
+        "type": "string",
+        "path": "$.subscriptions_url",
+        "nullable": false
+      },
+      "organizations_url": {
+        "type": "string",
+        "path": "$.organizations_url",
+        "nullable": false
+      },
+      "repos_url": {
+        "type": "string",
+        "path": "$.repos_url",
+        "nullable": false
+      },
+      "events_url": {
+        "type": "string",
+        "path": "$.events_url",
+        "nullable": false
+      },
+      "received_events_url": {
+        "type": "string",
+        "path": "$.received_events_url",
+        "nullable": false
+      },
+      "type": {
+        "type": "string",
+        "path": "$.type",
+        "nullable": false
+      },
+      "user_view_type": {
+        "type": "string",
+        "path": "$.user_view_type",
+        "nullable": false
+      },
+      "site_admin": {
+        "type": "boolean",
+        "path": "$.site_admin",
+        "nullable": false
+      },
+      "name": {
+        "type": "string",
+        "path": "$.name",
+        "nullable": false
+      },
+      "company": {
+        "type": "string",
+        "path": "$.company",
+        "nullable": false
+      },
+      "blog": {
+        "type": "string",
+        "path": "$.blog",
+        "nullable": false
+      },
+      "location": {
+        "type": "string",
+        "path": "$.location",
+        "nullable": false
+      },
+      "email": {
+        "type": "null",
+        "path": "$.email",
+        "nullable": true
+      },
+      "hireable": {
+        "type": "null",
+        "path": "$.hireable",
+        "nullable": true
+      },
+      "bio": {
+        "type": "null",
+        "path": "$.bio",
+        "nullable": true
+      },
+      "twitter_username": {
+        "type": "null",
+        "path": "$.twitter_username",
+        "nullable": true
+      },
+      "public_repos": {
+        "type": "integer",
+        "path": "$.public_repos",
+        "nullable": false
+      },
+      "public_gists": {
+        "type": "integer",
+        "path": "$.public_gists",
+        "nullable": false
+      },
+      "followers": {
+        "type": "integer",
+        "path": "$.followers",
+        "nullable": false
+      },
+      "following": {
+        "type": "integer",
+        "path": "$.following",
+        "nullable": false
+      },
+      "created_at": {
+        "type": "string",
+        "path": "$.created_at",
+        "nullable": false
+      },
+      "updated_at": {
+        "type": "string",
+        "path": "$.updated_at",
+        "nullable": false
+      }
+    },
+    "nullable": false
+  },
+  "sample_response": {
+    "login": "torvalds",
+    "id": 1024025,
+    "node_id": "MDQ6VXNlcjEwMjQwMjU=",
+    "avatar_url": "https://avatars.githubusercontent.com/u/1024025?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/torvalds",
+    "html_url": "https://github.com/torvalds",
+    "followers_url": "https://api.github.com/users/torvalds/followers",
+    "following_url": "https://api.github.com/users/torvalds/following{/other_user}",
+    "gists_url": "https://api.github.com/users/torvalds/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/torvalds/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/torvalds/subscriptions",
+    "organizations_url": "https://api.github.com/users/torvalds/orgs",
+    "repos_url": "https://api.github.com/users/torvalds/repos",
+    "events_url": "https://api.github.com/users/torvalds/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/torvalds/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false,
+    "name": "Linus Torvalds",
+    "company": "Linux Foundation",
+    "blog": "",
+    "location": "Portland, OR",
+    "email": null,
+    "hireable": null,
+    "bio": null,
+    "twitter_username": null,
+    "public_repos": 11,
+    "public_gists": 1,
+    "followers": 281926,
+    "following": 0,
+    "created_at": "2011-09-03T15:26:22Z",
+    "updated_at": "2026-01-13T07:10:05Z"
+  }
+}
